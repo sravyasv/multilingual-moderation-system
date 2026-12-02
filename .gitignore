@@ -1,0 +1,7 @@
+/Final_Model_2/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.streamlit/secrets.toml
